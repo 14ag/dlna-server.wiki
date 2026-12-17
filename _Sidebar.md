@@ -1,6 +1,6 @@
 ### For users
 
- [Getting Started](Getting-Started.md)
+ [Getting Started](Getting-Started)
 
  [Using the App](Using-the-App.md)
 
