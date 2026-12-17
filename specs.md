@@ -10,7 +10,7 @@
 
 2. when debug logs are enabled, the app currently writes to the log file and stdout and stderr. when started in console mode and debug mode is off, it should not hold the console session. by this i mean that when a user types `dlna-server.exe --headless`, it outputs to the console 'server is up' and sends an exitcode 0 if the upnp server(not just the app) starts correctly. after that he should be able to use the same terminal while the app runs in background. but if debug logs are on, the app should use the terminal to show logs, just like the way ping command works on the same terminal till its done or user presses Ctrl+C the startup option should use this flag. running dlna-server-gui or dlna-server-gui-bin on the terminal should never hold the session no matter what. this is because the gui has a log page already. 
 
-3. the test flags should be classified so to identify them from user flags.the session should never be held when a test flag is passed. when a test flag is passed with a debug flag, logs are written to file only. session not held, console output is what the flag specifies
+3. the test flags should be classified so to identify them from user flags.the session should never be held when a test flag is passed. when a test flag is passed with a debug flag, logs are written to file only. session not held, console output is what the flag specifies. 
 
 
 ---
@@ -104,4 +104,11 @@ the only time it starts up without auto adding the headless flag is when user op
 when headless mode is the only flag specifies, it acts as it already does. (app starts as a tray icon,load configs as usual, starts the server.)
 
 4. add `-- kill-server` and `-k` flag that stops the server then closes the app. when any of these two flags are specified, all other ones mentioned are overriden. meaning the server stops and app closes. if app was closed these do nothing
+
+5. i want it to have a test flag that makes it force localhost mode so that the test can search for the server without the test itself knowing its on localhost too.
+also, make changes to the standby mode that was implemented to make it adjusted to the localhost mode. the info dialogues and the ui text.
+under normal circumstance, if network is lost it should switch to localhost then resume when network is restored. no  warning dialogue box for this
+
+6. when user types 'localhost' or 127.0.0.1  or 127.1 in ip whitelist setting, the server will be in localhost mode when started.
+so there should be 2 tests, one that tests the flag, for the scenario where connection is lost, another tests the localhost setting for when the user explicitly wants localhost mode even if he has connection available. the flag should make the connection discovery function return that there are no connections rather that explicitly tell it to localhost. the setting should tell it to explicitly localhost, skipping net checks entirely and when user canges it it goes back to normal where it can check for connection. proxy settings should be greyed out and internally disreguarded(when app is used in a cli) when localhost mode is on. also in the edits you have made to the docs, make them sound more human instead of short punchy sentences
 
