@@ -2,34 +2,34 @@
 
  [Getting Started](Getting-Started)
 
- [Using the App](Using-the-App.md)
+ [Using the App](Using-the-App)
 
- [Configuration](Configuration.md)
+ [Configuration](Configuration)
 
- [Docker](Docker.md)
+ [Docker](Docker)
 
- [Troubleshooting](Troubleshooting.md)
+ [Troubleshooting](Troubleshooting)
 
- [Platform Differences](Platform-Differences.md)
+ [Platform Differences](Platform-Differences)
 
- [Known Issues](Known-Issues.md)
+ [Known Issues](Known-Issues)
 
- [Specs](Specs.md)
+ [Specs](Specs)
 
- [Privacy Policy](Privacy.md)
+ [Privacy Policy](Privacy)
 
 ### For developers
 
- [Development Guide](Development-Guide.md)
+ [Development Guide](Development-Guide)
 
- [Architecture](Architecture.md)
+ [Architecture](Architecture)
 
- [Protocol Reference](Protocol-Reference.md)
+ [Protocol Reference](Protocol-Reference)
 
- [Discovery Deep Dive](Discovery.md)
+ [Discovery Deep Dive](Discovery)
 
- [Media Library Deep Dive](Media-Library.md)
+ [Media Library Deep Dive](Media-Library)
 
- [Testing](Testing.md)
+ [Testing](Testing)
 
- [UI](UI.md)
+ [UI](UI)
