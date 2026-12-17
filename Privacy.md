@@ -1,6 +1,6 @@
 # Privacy Policy
 
-Last updated: 14 December 2026
+Last updated: 17 December 2026
 
 This policy explains how dlna-server handles information on Windows and Linux. The app includes a UPnP/DLNA media server, which shares media with players that can reach it.
 
