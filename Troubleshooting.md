@@ -4,6 +4,8 @@ Each entry lists the symptom, the likely cause, and what to do. Turn on **Debug 
 
 ## The player does not find the server
 
+You can check that the HTTP server and media catalog are available independently of DLNA discovery by opening `http://127.0.0.1:8200/browse` on the server computer. From another device, use the server's network address and configured HTTP port. If the page opens locally but not remotely, check the firewall and IP whitelist. If it opens remotely but your player does not list the server, troubleshoot SSDP discovery below.
+
 | Check | Why it matters | What to do |
 |---|---|---|
 | Is the status `Server running`? | The server advertises only while it runs. | Press **Start**. |

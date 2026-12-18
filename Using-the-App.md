@@ -103,6 +103,10 @@ The Linux `dlna-server` command shows nothing unless **Debug log** is on. With *
 
 See [Troubleshooting](Troubleshooting.md#only-this-computer-can-reach-the-server).
 
+## Browse media in a web browser
+
+While the server is running, open `http://127.0.0.1:8200/browse` on the computer running it. To browse from another device, replace `127.0.0.1` with the server's network address. Use the HTTP port configured in Settings if it is not `8200`. The page lets you navigate the shared folders and open supported media in the browser.
+
 ## Closing the window
 
 | Platform | While the server is stopped | While the server is running |

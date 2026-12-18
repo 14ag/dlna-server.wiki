@@ -18,6 +18,7 @@ Discovery (SSDP) is in the [Discovery Deep Dive](Discovery.md).
 | Method | Path | Reply |
 |---|---|---|
 | GET, HEAD | `/description.xml` | Device description. |
+| GET | `/browse` or `/browse/<id>` | HTML page for browsing shared media. The root path `/` redirects to `/browse`. |
 | GET, HEAD | `/ContentDirectory.xml` | ContentDirectory service description (SCPD). |
 | GET, HEAD | `/ConnectionManager.xml` | ConnectionManager service description (SCPD). |
 | GET, HEAD | `/icons/server_icon_48.png`, `_120.png`, `_256.png` | Device icons. |

@@ -56,6 +56,8 @@ The Flatpak build can read your home folder. Media outside your home folder is n
 
 The status line shows `starting server...`, then `scanning...`, then `Server running`. Players can find the server as soon as it starts, even while the scan runs. Items appear as the scan finds them.
 
+You can also browse the shared media in a web browser while the server is running. See [Check from a player](#check-from-a-player) for the browser address.
+
 ### Windows firewall prompt
 
 The first time you press **Start**, the app checks the Windows Firewall. If the rules are missing, it asks:
@@ -73,6 +75,8 @@ If you choose **No**, the server does not start.
 3. Open the server. You see one folder for each source.
 
 If the player does not find the server, see [Troubleshooting](Troubleshooting.md).
+
+To browse the same library in a browser, open `http://127.0.0.1:8200/browse` on the server computer, or use `http://<server-address>:8200/browse` from another device.
 
 ## Use the command line
 
