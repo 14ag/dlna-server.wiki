@@ -60,6 +60,8 @@ remove the view logs button from the settings.
 18. dlna_server_14ag is supposed to be the internal name that ids the app. user should see dlna-server.exe for the windows gui and cli, dlna-server for the linux cli and dlna-server-gui or dlna-server-gui-bin to launch or work with the gui enabled version of the linux app. the point is to just not make the user use dlna_server_14ag to operate with the app. whenever the reverse dns like name is required, it should use com.app.dlna_server_14ag
 
 
+19. the server's webpage such that when the user double clicks the apps icon from the networks folder, it opens the app's web page with movie files. it should be navigable with keyboard and arrow keys on devices. on pressing play, it should have a browser player nad not try to download the movie
+
 
 ## windows gui
 - the firewall function should generates and saves rules as `DLNA Server-n` where n is the first 5 digits of the hash calculated from the application executable's path
@@ -112,3 +114,4 @@ under normal circumstance, if network is lost it should switch to localhost then
 6. when user types 'localhost' or 127.0.0.1  or 127.1 in ip whitelist setting, the server will be in localhost mode when started.
 so there should be 2 tests, one that tests the flag, for the scenario where connection is lost, another tests the localhost setting for when the user explicitly wants localhost mode even if he has connection available. the flag should make the connection discovery function return that there are no connections rather that explicitly tell it to localhost. the setting should tell it to explicitly localhost, skipping net checks entirely and when user canges it it goes back to normal where it can check for connection. proxy settings should be greyed out and internally disreguarded(when app is used in a cli) when localhost mode is on. also in the edits you have made to the docs, make them sound more human instead of short punchy sentences
 
+7. whenever there is no media on the list, the app should show a popup asking if it should share the folder that it has been placed in. on clicking yes, it immediately adds then starts server

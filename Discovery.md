@@ -207,7 +207,7 @@ Setting `DLNA_SERVER_SKIP_FIREWALL` skips all of this.
 ## Known limits
 
 - Only five targets exist. A search for any other `ST` gets no answer.
-- When the computer has no usable network address, the server keeps SSDP active on loopback. This lets players on the same computer find it while the network is down. As soon as a network address returns, the server resumes normal discovery by itself.
+- When the computer has no usable network address, the server advertises a loopback `LOCATION` and lets the operating system choose the multicast route. Some local control points, including VLC's libupnp-based discovery, send searches through the system-selected route; pinning those SSDP packets to loopback can make the server invisible to them. When a network address returns, the server resumes normal discovery by itself. An IP whitelist that explicitly selects localhost keeps SSDP pinned to loopback.
 - No `ssdp:update` message is sent. A changed address set causes `byebye` and a new `alive` burst.
 - The IP whitelist does not apply to SSDP. It applies to HTTP.
 - Link-local IPv6 is dropped whenever another address exists.
